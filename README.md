@@ -2,7 +2,10 @@
 
 A competitive adversarial game-playing agent written in C++ for  **Heirs** , a custom two-player strategy board game played on a 12x12 board with 8 distinct piece types. Built for USC's CSCI-561 (Foundations of Artificial Intelligence), Spring 2026.
 
-**Result:** Scored 100/100 on grading criteria, defeating both the random and minimax TA reference agents across all 20 evaluated games.
+## Results
+
+* **Class tournament: 19th out of 201 (top 10%)** — 77 points in the final 46-player round-robin, advanced through all 13 elimination rounds.
+* **Grading: 100/100** — defeated both the random and minimax TA reference agents across all 20 evaluated games.
 
 ---
 
